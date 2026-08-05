@@ -1,11 +1,11 @@
-# 🕷️️ Scraping Repos — Agent-Ready Index
+# 🕷️️ ScrapeHub — Agent-Ready Index of Web Scraping Tools
 
-> **Curated collection of web scraping tools, ranked by GitHub Stars.**
+> **ScrapeHub is a curated collection of web scraping tools, crawlers, parsers and browser automation libraries, ranked by GitHub Stars.**
 > Designed for both humans and AI agents — parse the tables below to match any scraping task to the right tool.
 
 Star counts verified at time of writing. Links point to GitHub unless noted.
 
-[![GitLab](https://img.shields.io/badge/GitLab-scrapehub-orange)](https://gitlab.com/fazaleee123cr7/scrapehub)  [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://gitlab.com/fazaleee123cr7/scrapehub/-/issues)
+[![GitHub](https://img.shields.io/badge/GitHub-scrapehub-black)](https://github.com/newchannelid432-code/scrapehub)  [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/newchannelid432-code/scrapehub/issues)  [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/newchannelid432-code/scrapehub/blob/main/LICENSE)
 
 ---
 
@@ -314,7 +314,7 @@ Low-level parser libraries that power the higher-level tools above.
 
 ## Contributing
 
-PRs welcome! Open an [issue](https://gitlab.com/fazaleee123cr7/scrapehub/-/issues) or submit a merge request.
+PRs welcome! Open an [issue](https://github.com/newchannelid432-code/scrapehub/issues) or submit a pull request.
 
 **Guidelines:**
 - Keep descriptions short and factual
